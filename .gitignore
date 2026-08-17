@@ -1,0 +1,10 @@
+# Operating System Files
+.DS_Store
+
+# Node/NPM (if you ever add it)
+node_modules/
+package-lock.json
+
+# Build/Zip artifacts
+*.zip
+*.log
